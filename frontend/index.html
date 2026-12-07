@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic Tac Toe</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container">
+        <h1>TIC TAC TOE</h1>
+        <p class="subtitle">The Ultimate 2 Player Game</p>
+
+        <section class="scoreboard" aria-label="Scoreboard">
+            <div class="score"><h2>Player X</h2><span id="xScore">0</span></div>
+            <div class="score"><h2>Draws</h2><span id="drawScore">0</span></div>
+            <div class="score"><h2>Player O</h2><span id="oScore">0</span></div>
+        </section>
+
+        <h2 id="status" aria-live="polite">Player X's Turn</h2>
+
+        <section class="board" aria-label="Tic Tac Toe board">
+            <button class="cell" data-row="0" data-col="0" aria-label="Row 1 column 1"></button>
+            <button class="cell" data-row="0" data-col="1" aria-label="Row 1 column 2"></button>
+            <button class="cell" data-row="0" data-col="2" aria-label="Row 1 column 3"></button>
+            <button class="cell" data-row="1" data-col="0" aria-label="Row 2 column 1"></button>
+            <button class="cell" data-row="1" data-col="1" aria-label="Row 2 column 2"></button>
+            <button class="cell" data-row="1" data-col="2" aria-label="Row 2 column 3"></button>
+            <button class="cell" data-row="2" data-col="0" aria-label="Row 3 column 1"></button>
+            <button class="cell" data-row="2" data-col="1" aria-label="Row 3 column 2"></button>
+            <button class="cell" data-row="2" data-col="2" aria-label="Row 3 column 3"></button>
+        </section>
+
+        <p id="errorMessage" role="alert"></p>
+
+        <div class="buttons">
+            <button id="newGame">New Game</button>
+            <button id="resetScore">Reset Score</button>
+        </div>
+        <p class="footer"></p>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,137 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+    color: #fff;
+    background: linear-gradient(135deg, #10172a, #252b48);
+}
+
+.container {
+    width: 100%;
+    max-width: 450px;
+    padding: 30px 20px;
+    text-align: center;
+    background: #1c2440;
+    border-radius: 20px;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, .4);
+}
+
+h1 {
+    margin-bottom: 8px;
+    color: #38d9ff;
+    font-size: 36px;
+}
+
+.subtitle {
+    margin-bottom: 25px;
+    color: #aab4d0;
+}
+
+.scoreboard {
+    display: flex;
+    gap: 10px;
+    justify-content: space-between;
+    margin-bottom: 25px;
+}
+
+.score {
+    flex: 1;
+    padding: 12px 5px;
+    background: #303a5b;
+    border-radius: 12px;
+}
+
+.score h2 {
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+.score span {
+    color: #38d9ff;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+#status {
+    margin-bottom: 20px;
+    color: #ffcf70;
+    font-size: 20px;
+}
+
+.board {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    width: 100%;
+    aspect-ratio: 1;
+}
+
+.cell {
+    min-width: 0;
+    border: 2px solid #465477;
+    border-radius: 12px;
+    background: #303a5b;
+    color: white;
+    font-size: clamp(40px, 12vw, 65px);
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.cell:hover:not(:disabled) {
+    background: #435174;
+    border-color: #38d9ff;
+}
+
+.cell:disabled {
+    cursor: not-allowed;
+}
+
+.cell.x { color: #38d9ff; }
+.cell.o { color: #ff9d70; }
+
+.buttons {
+    display: flex;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.buttons button {
+    flex: 1;
+    padding: 13px 8px;
+    border: 0;
+    border-radius: 10px;
+    background: #38bdf8;
+    color: #10172a;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.buttons button:hover { background: #7dd3fc; }
+#resetScore { background: #ffbd69; }
+
+#errorMessage {
+    min-height: 18px;
+    margin-top: 10px;
+    color: #ff8585;
+    font-size: 13px;
+}
+
+.footer {
+    margin-top: 25px;
+    color: #8794b6;
+    font-size: 12px;
+}
+
+@media (max-width: 380px) {
+    .container { padding: 22px 14px; }
+    h1 { font-size: 29px; }
+}
